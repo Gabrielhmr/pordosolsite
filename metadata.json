@@ -1,0 +1,6 @@
+{
+  "name": "Pousada Pôr do Sol · Barra Nova",
+  "description": "Pousada pé na areia em Barra Nova, Cascavel (CE), com suítes para famílias e kitesurfistas, previsão de vento ao vivo e reserva direta via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
